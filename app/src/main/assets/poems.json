@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "title": "Mankuthimmana Kagga",
+    "poet": "D. V. Gundappa",
+    "era": "Modern Era",
+    "form": "Kagga",
+    "verse": "ಹುಲ್ಲು ಆಗು ಬೆಟ್ಟದಡಿ, ಮನೆಗೆ ಮಲ್ಲಿಗೆಯಾಗು\nಕಲ್ಲಾಗು ಕಷ್ಟಗಳ ಮಳೆಯ ವಿಧಿಯಲಿ\nಬೆಲ್ಲವಾಗು ದೀನ ದುರ್ಬಲರ ಕಷ್ಟಗಳಲಿ\nಎಲ್ಲರೊಳಗೊಂದಾಗು ಮಂಕುತಿಮ್ಮ",
+    "bhavartha": "Be like the grass at the foot of a mountain, be like a jasmine flower to your home. Be like a stone in the rain of difficulties. Be like jaggery in the troubles of the poor and weak. Be one among all, O Mankuthimma.",
+    "audioPath": "mankuthimma_1.mp3"
+  },
+  {
+    "id": 2,
+    "title": "Hachavu Kannadada Deepa",
+    "poet": "D. S. Karki",
+    "era": "Modern Era",
+    "form": "Lyric",
+    "verse": "ಹಚ್ಚೇವು ಕನ್ನಡದ ದೀಪ\nಕರುನಾಡ ದೀಪ ಸಿರಿನುಡಿಯ ದೀಪ\nಒಲವೆತ್ತಿ ಹಿಡಿದ ದೀಪ",
+    "bhavartha": "We shall light the lamp of Kannada, the lamp of Karunadu, the lamp of the rich language, the lamp held high with love.",
+    "audioPath": "hachavu_kannada.mp3"
+  }
+]
